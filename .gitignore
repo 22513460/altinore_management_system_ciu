@@ -1,0 +1,16 @@
+node_modules/
+node.exe
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# AI development artifacts
+.aistudio/
+.antigravity/
+
+# Generated PWA development files
+dev-dist/
