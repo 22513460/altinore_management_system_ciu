@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root {
+  /* Warm Ivory, Golden Cream, Champagne, Soft Beige, Dark Brown, and Gold */
+  --color-primary-background: #FAF7F2;
+  --color-header-background: #FCFCFC;
+  --color-card-background: #FFFFFF;
+  --color-dark-brown: #5A2E0B;
+  --color-dark-brown-text: #381907;
+  --color-amber-brown: #754825;
+  --color-main-gold: #D99A2B;
+  --color-light-gold: #F7C64A;
+  --color-pale-gold: #FFE88A;
+  --color-golden-cream: #F5EEDB;
+  --color-soft-champagne: #FDFBF7;
+  --color-soft-beige: #F2EBE0;
+  --color-white: #FFFFFF;
+
+  --gradient-gold: linear-gradient(
+    90deg,
+    #C6871F 0%,
+    #D99A2B 40%,
+    #E5A536 75%,
+    #F7C64A 100%
+  );
+
+  /* Surfaces & Borders */
+  --surface-bg: #FAF7F2;
+  --surface-header: #FCFCFC;
+  --surface-card: #FFFFFF;
+  --surface-card-warm: #FDFBF7;
+  --surface-input: #FFFFFF;
+  --border-subtle: #EBE3D5;
+  --border-gold-subtle: rgba(217, 154, 43, 0.25);
+  --border-gold-medium: rgba(217, 154, 43, 0.45);
+  --border-gold-strong: #D99A2B;
+}
+
+body {
+  font-family: 'Nunito Sans', 'Nunito', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--color-primary-background);
+  color: var(--color-dark-brown-text);
+}
+
+/* Custom Scrollbar for Warm Light Theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #E0D5C3;
+  border-radius: 9999px;
+  border: 1px solid rgba(217, 154, 43, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C4AD8D;
+}
+
+/* Warm Gold Accent Utilities */
+.gold-text-gradient {
+  background: var(--gradient-gold);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-btn-gradient {
+  background: var(--gradient-gold);
+  color: #381907;
+  font-weight: 800;
+  transition: all 0.2s ease-in-out;
+}
+.gold-btn-gradient:hover {
+  filter: brightness(1.05);
+  box-shadow: 0 4px 14px rgba(217, 154, 43, 0.25);
+}
+.gold-btn-gradient:active {
+  transform: scale(0.98);
+}
+
+.card-altinore {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: 1.25rem;
+  box-shadow: 0 1px 3px rgba(56, 25, 7, 0.04);
+}
+
+.card-altinore-elevated {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-gold-subtle);
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 16px rgba(56, 25, 7, 0.06);
+}
+
+.font-display {
+  font-family: 'Nunito Sans', 'Nunito', -apple-system, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* PWA touch ergonomics: prevent accidental selection outside editable controls. */
+body, body *:not(input):not(textarea):not([contenteditable]):not([contenteditable] *) {
+  -webkit-user-select: none;
+  user-select: none;
+}
+input, textarea, [contenteditable], [contenteditable] * {
+  -webkit-user-select: text;
+  user-select: text;
+}

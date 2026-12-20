@@ -1,0 +1,15 @@
+node_modules
+node.exe
+dist
+dev-dist
+build
+.git
+.gitignore
+.vscode
+.antigravity
+.aistudio
+.env*
+!.env.example
+*.log
+bun.lock
+README.md

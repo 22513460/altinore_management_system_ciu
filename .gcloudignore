@@ -1,0 +1,17 @@
+# Google Cloud Run / Cloud Build ignore file
+.gcloudignore
+.git
+.gitignore
+.vscode
+.antigravity
+.aistudio
+node_modules/
+node.exe
+dist/
+dev-dist/
+build/
+.env*
+!.env.example
+*.log
+bun.lock
+README.md
